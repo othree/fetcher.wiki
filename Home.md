@@ -1,8 +1,9 @@
 TODO
 ----
 
-* header checker
-* header obj
-* test
-* intro
-* doc
+- [ ] accepts
+- [ ] header checker
+- [ ] header obj
+- [ ] test
+- [ ] intro
+- [ ] doc
