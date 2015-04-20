@@ -1,10 +1,10 @@
 TODO
 ----
 
-- [ ] accepts
-- [ ] use Headers
+- [x] accepts
+- [x] use Headers
 - [ ] header checker
-- [ ] header obj
+- [x] header obj
 - [ ] test
 - [ ] intro
 - [ ] doc
