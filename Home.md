@@ -4,6 +4,8 @@ TODO
 - [x] accepts
 - [x] use Headers
 - [x] header obj
-- [ ] test
+- [x] test
 - [x] intro
-- [ ] doc
+- [x] doc
+- [ ] status text
+- [ ] no body
