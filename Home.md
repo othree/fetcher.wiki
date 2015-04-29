@@ -10,7 +10,7 @@ TODO
   - [x] accepts
   - [x] type
   - [ ] processData
-  - [ ] convertors
+  - [ ] converters
   - [ ] setup
 - [ ] test
   - [x] simple test
