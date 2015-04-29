@@ -7,7 +7,7 @@ TODO
 - [x] status text
 - [x] no body
 - [ ] todo
-  - [ ] accept
+  - [x] accepts
   - [ ] type
   - [ ] processData
 - [ ] test
