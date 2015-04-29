@@ -6,6 +6,10 @@ TODO
 - [x] header obj
 - [x] status text
 - [x] no body
+- [ ] todo
+  - [ ] accept
+  - [ ] type
+  - [ ] processData
 - [ ] test
   - [x] simple test
   - [x] timeout
