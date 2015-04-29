@@ -8,9 +8,9 @@ TODO
 - [x] no body
 - [ ] test
   - [x] simple test
-  - [ ] timeout
+  - [x] timeout
   - [ ] catch error
 - [ ] doc
   - [ ] JSDoc
-  - [ ] update readme
-  - [ ] jQuery options object table
+  - [x] update readme
+  - [x] jQuery options object table
