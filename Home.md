@@ -8,7 +8,7 @@ TODO
 - [x] no body
 - [ ] todo
   - [x] accepts
-  - [ ] type
+  - [x] type
   - [ ] processData
 - [ ] test
   - [x] simple test
